@@ -1,0 +1,54 @@
+Programming Practice Worksheet Total Marks: 20 Name: AAMIR SARBULAND Date: 28/12/26
+Question 1: Monthly Salary Calculator [5 Marks] Ask the user to enter their name and monthly salary. Calculate their yearly salary. EXPECTED OUTPUT 
+Enter your name: Arnav 
+Enter your monthly salary: 15000 
+Hello Arnav! 
+Your yearly salary is 180000. 
+Solution / Code: 
+
+name = input("Enter your name: ")
+monthly_salary = int(input("Enter your monthly salary: "))
+
+yearly_salary = monthly_salary * 12
+
+print(f"Hello {name}!")
+print(f"Your yearly salary is {yearly_salary}.")
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Question 2: Remaining Life Calculator [5 Marks] Ask the user to enter their current age. Calculate how many years are left until they turn 60. EXPECTED OUTPUT 
+Enter your age: 25 
+You have 35 years left until you turn 60. 
+Solution / Code: 
+
+age = int(input("Enter your age: "))
+
+years_left = 60 - age
+
+print(f"You have {years_left} years left until you turn 60.")
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Question 3: Marks Calculator [5 Marks] Ask the user to enter marks obtained in three subjects. Calculate their total marks. EXPECTED OUTPUT 
+Enter marks in English: 80 
+Enter marks in Maths: 90 
+Enter marks in Science: 85 
+Your total marks are 255. 
+Solution / Code: 
+
+english = int(input("Enter marks in English: "))
+maths = int(input("Enter marks in Maths: "))
+science = int(input("Enter marks in Science: "))
+
+total_marks = english + maths + science
+
+print(f"Your total marks are {total_marks}.")
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Question 4: Travel Distance Calculator [5 Marks] Ask the user to enter the distance travelled in one day. Calculate the total distance travelled in 7 days, assuming the daily distance remains the same. 
+EXPECTED OUTPUT 
+Enter distance travelled in one day: 15 
+Total distance travelled in 7 days is 105. 
+Solution / Code: 
+
+daily_distance = int(input("Enter distance travelled in one day: "))
+
+total_distance = daily_distance * 7
+
+print(f"Total distance travelled in 7 days is {total_distance}.")
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
