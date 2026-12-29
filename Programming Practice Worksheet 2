@@ -1,0 +1,64 @@
+1. Pass or Fail 
+Ask the user to enter their score (an integer out of 100 ). 
+If the score is 40 or above, print "Pass" . 
+Otherwise, print "Fail" . 
+Solution/Code:
+
+score = int(input("Enter your score out of 100: "))
+
+if score >= 40:
+    print("Pass")
+else:
+    print("Fail")
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+2. Even or Odd 
+Ask the user to enter an integer. 
+Check whether the number is divisible by 2 using % . 
+Print "Even" if it is, and "Odd" if it is not. 
+Solution/Code:
+
+number = int(input("Enter an integer: "))
+
+if number % 2 == 0:
+    print("Even")
+else:
+    print("Odd")
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+3. Voting Eligibility 
+Ask the user for their age (an integer). 
+If the age is 18 or more, print "Eligible to vote" . 
+Otherwise, print "Not eligible to vote" . 
+Solution/Code:
+
+age = int(input("Enter your age: "))
+
+if age >= 18:
+    print("Eligible to vote")
+else:
+    print("Not eligible to vote")
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+4. Temperature Check 
+Ask the user for the temperature in Celsius (a number). 
+If the temperature is greater than 30 , print "Hot day" . 
+Otherwise, print "Not a hot day" . 
+Solution/Code:
+temp = float(input("Enter the temperature in Celsius: "))
+
+if temp > 30:
+    print("Hot day")
+else:
+    print("Not a hot day")
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+5. Larger of Two Numbers 
+Ask the user to enter two numbers ( num1 and num2 ). 
+Print whichever number is greater (or print "First number is greater" / "Second number is greater" ) using a basic if / else . 
+Solution/Code:
+
+num1 = float(input("Enter the first number: "))
+num2 = float(input("Enter the second number: "))
+
+if num1 > num2:
+    print("First number is greater")
+else:
+    print("Second number is greater")
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
