@@ -1,0 +1,103 @@
+1. Grade Calculator ( if / elif / else ) 
+Ask the user to enter their marks (an integer from 0 to 100 ). 
+90 and above → Print "Grade A" 
+75 to 89 → Print "Grade B" 
+60 to 74 → Print "Grade C" 
+40 to 59 → Print "Grade D" 
+Below 40 → Print "Fail" 
+Solution/Code:
+marks = int(input("Enter your marks (0-100): "))
+
+if marks < 0 or marks > 100:
+    print("Invalid marks. Please enter a value between 0 and 100.")
+elif marks >= 90:
+    print("Grade A")
+elif marks >= 75:
+    print("Grade B")
+elif marks >= 60:
+    print("Grade C")
+elif marks >= 40:
+    print("Grade D")
+else:
+    print("Fail")
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+2. Number Sign & Parity Checker (Nested if / else ) 
+Ask the user to enter an integer. 
+First check if the number is positive, negative, or zero. 
+If it is positive, use a nested if / else to also print whether it is "Even" or "Odd" . If it is negative, simply print "Negative number" . 
+If it is zero, print "Zero" .
+Solution/Code:
+num = int(input("Enter an integer: "))
+
+if num > 0:
+    if num % 2 == 0:
+        print("Even")
+    else:
+        print("Odd")
+elif num < 0:
+    print("Negative number")
+else:
+    print("Zero")
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+3. Electricity Bill Estimator ( if / elif / else ) 
+Ask the user to enter the units of electricity consumed (an integer). 
+First 100 units ( 0 to 100 ): $2 per unit. 
+Next 100 units ( 101 to 200 ): $3 per unit (on the units above 100 ). 
+Above 200 units: $5 per unit (on the units above 200 ). 
+Calculate and print the total bill. 
+Solution/Code:
+units = int(input("Enter units consumed: "))
+
+units = int(input("Units: "))
+
+if units <= 100:
+    bill = units * 2
+elif units <= 200:
+    bill = 200 + (units - 100) * 3        # 200 is the first 100 units * $2
+else:
+    bill = 200 + 300 + (units - 200) * 5  # +300 is the next 100 units * $3
+
+print("Total bill: $", bill)
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+4. Simple Login Check (Nested if / else ) 
+Store a fixed username and password in your program (for example, user = "admin" and pwd = "1234" ). 
+Ask the user to enter a username. 
+Only if the username matches, ask for the password inside the if block: If the password matches, print "Login successful" . 
+Otherwise, print "Wrong password" . 
+If the username does not match, print "Username not found" .
+Solution/Code:
+user = "admin"
+pwd = "1234"
+
+username = input("Username: ")
+
+if username == user:
+    password = input("Password: ")
+    if password == pwd:
+        print("Login successful")
+    else:
+        print("Wrong password")
+else:
+    print("Username not found")
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+5. Triangle Type Identifier ( if / elif / else + Nested Check) 
+Ask the user to enter the three sides of a triangle ( a , b , c ). 
+First check if the sides form a valid triangle ( a + b > c , a + c > b , and b + c > a ). If valid, use a nested if / elif / else to print: 
+"Equilateral" if all three sides are equal. 
+"Isosceles" if any two sides are equal. 
+"Scalene" if all three sides are different. 
+If not valid, print "Not a valid triangle" .
+Solution/Code:
+a = float(input("Side a: "))
+b = float(input("Side b: "))
+c = float(input("Side c: "))
+
+if a + b > c and a + c > b and b + c > a:
+    if a == b == c:
+        print("Equilateral")
+    elif a == b or b == c or a == c:
+        print("Isosceles")
+    else:
+        print("Scalene")
+else:
+    print("Not a valid triangle")
