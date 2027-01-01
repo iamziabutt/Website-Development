@@ -1,0 +1,29 @@
+-- 1. Create the employees table
+CREATE TABLE employees (
+    id INT,
+    name VARCHAR(50),
+    job VARCHAR(50)
+);
+
+-- 2. Add workers to the employees table
+INSERT INTO employees VALUES
+(101, 'Tarun', 'Investigator'),
+(102, 'Maya', 'Sales'),
+(103, 'Leo', 'Finance'),
+(104, 'Chloe', 'IT');
+
+-- 3. Create the fraud_list table
+CREATE TABLE fraud_list (
+    id INT,
+    reason VARCHAR(100)
+);
+
+-- 4. Add the rule-breakers to the fraud_list table
+INSERT INTO fraud_list VALUES
+(102, 'Fake receipts'),
+(104, 'Stole equipment');
+
+-- 5. Match both tables to get the final result
+SELECT employees.name, fraud_list.reason
+FROM employees
+JOIN fraud_list ON employees.id = fraud_list.id;
