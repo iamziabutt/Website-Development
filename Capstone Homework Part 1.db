@@ -1,0 +1,21 @@
+-- 1. Create the detailed employees table
+CREATE TABLE employees (
+    id INT,
+    name VARCHAR(50),
+    job VARCHAR(50),
+    department VARCHAR(50),
+    salary INT,
+    city VARCHAR(50),
+    hire_date DATE
+);
+
+-- 2. Add workers and all their details
+INSERT INTO employees VALUES
+(201, 'Harsh', 'Manager', 'Operations', 85000, 'London', '2022-03-15'),
+(202, 'Aarav', 'Software Developer', 'IT', 72000, 'Manchester', '2023-07-01'),
+(203, 'Priya', 'Data Analyst', 'Finance', 68000, 'Birmingham', '2024-01-10'),
+(204, 'Rohan', 'Designer', 'Marketing', 58000, 'London', '2024-09-20');
+
+-- 3. Get EVERY detail for EVERY employee
+SELECT *
+FROM employees;
